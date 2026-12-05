@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75.0", "wheel>=0.45.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond-pricing-engine"
+version = "0.1.0"
+description = "Deterministic high-precision, high-throughput bond pricing engine with price elasticity of demand."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "hypothesis>=6.120.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

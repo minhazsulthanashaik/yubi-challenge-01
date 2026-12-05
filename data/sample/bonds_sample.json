@@ -1,0 +1,17 @@
+[
+  {
+    "bond_id": "BOND-IN-2031-01",
+    "currency": "INR",
+    "notional": "1000000.00",
+    "coupon_rate": "0.0725",
+    "frequency": 2,
+    "issue_date": "2024-06-15",
+    "first_coupon_date": "2024-12-15",
+    "maturity_date": "2031-06-15",
+    "settlement_date": "2026-12-04",
+    "day_count": "ACT/365F",
+    "business_day_convention": "FOLLOWING",
+    "elasticity": -0.85,
+    "baseline_demand": "500.00"
+  }
+]
